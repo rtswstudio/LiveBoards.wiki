@@ -1,4 +1,4 @@
-# Schema
+## Schema
 
 ````json
 {
@@ -48,7 +48,7 @@
 }
 ````
 
-# Example
+## Example
 
 ````json
 {
