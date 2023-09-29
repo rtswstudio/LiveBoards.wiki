@@ -1,5 +1,3 @@
-# Concepts
-
 Concepts can be best explained by introducing a real use case. Let's say we want a pie chart to show the distribution of used browsers, for example based on some web server log feed. The next sections will show how to configure this in **LiveBoards**.
 
 ## Tables
