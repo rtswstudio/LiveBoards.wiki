@@ -57,5 +57,5 @@ curl http://localhost:8888/api/1/health
     "free": 56860968
   },
   "version": "0.1"
-  }
+}
 ```
