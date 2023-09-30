@@ -1,19 +1,25 @@
 ## Summary
 
-| Method   | URI                                 | Description                          |
-|----------|-------------------------------------|--------------------------------------|
-| `GET`    | `/api/[VERSION]`                    | OpenAPI 2.0 compliant API definition |
-| `GET`    | `/api/[VERSION]/health`             | Health check                         |
-| `POST`   | `/api/[VERSION]/boards`             | Create new board                     |
-| `GET`    | `/api/[VERSION]/boards`             | List board names                     |
-| `GET`    | `/api/[VERSION]/boards/[NAME]`      | Render board in HTML                 |
-| `DELETE` | `/api/[VERSION]/boards/[NAME]`      | Delete existing board                |
-| `POST`   | `/api/[VERSION]/tables`             | Create new table                     |
-| `GET`    | `/api/[VERSION]/tables`             | List table names                     |
-| `DELETE` | `/api/[VERSION]/tables/[NAME]`      | Delete existing table                |
-| `POST`   | `/api/[VERSION]/tables/[NAME]/rows` | Add new row to existing table        |
+| Method   | URI                                 | Description                   |
+|----------|-------------------------------------|-------------------------------|
+| `GET`    | `/api/[VERSION]`                    | API Definition                |
+| `GET`    | `/api/[VERSION]/health`             | Health Check                  |
+| `POST`   | `/api/[VERSION]/boards`             | Create New Board              |
+| `GET`    | `/api/[VERSION]/boards`             | List Board Names              |
+| `GET`    | `/api/[VERSION]/boards/[NAME]`      | Render Board in HTML          |
+| `DELETE` | `/api/[VERSION]/boards/[NAME]`      | Delete Existing Board         |
+| `POST`   | `/api/[VERSION]/tables`             | Create New Table              |
+| `GET`    | `/api/[VERSION]/tables`             | List Table Names              |
+| `DELETE` | `/api/[VERSION]/tables/[NAME]`      | Delete Existing Table         |
+| `POST`   | `/api/[VERSION]/tables/[NAME]/rows` | Add New Row to Existing Table |
 
-### Health check
+## Reference
+
+### API Definition
+
+*TODO*
+
+### Health Check
 
 **Method**
 
