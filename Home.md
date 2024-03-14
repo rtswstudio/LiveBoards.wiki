@@ -4,11 +4,11 @@ LiveBoards allows real-time visualization of your data as events occur, using on
 
 ## Next Steps
 
-For a quick start see Running the Application.
+For a quick start see [Running the Application](https://github.com/rtswstudio/LiveBoards/wiki/1.-Running-the-Application).
 
-See TODO for further configuration options.
+See [Configuration](https://github.com/rtswstudio/LiveBoards/wiki/2.-Configuration) for further configuration options.
 
-Familiarize yourself with TODO used in LiveBoards.
+Familiarize yourself with [Concepts](https://github.com/rtswstudio/LiveBoards/wiki/3.-Concepts) used in LiveBoards.
 
-Start developing and integrating clients using the TODO.
+Start developing and integrating clients using the [API Reference](https://github.com/rtswstudio/LiveBoards/wiki/4.-API-Reference).
 
