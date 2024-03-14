@@ -10,5 +10,5 @@ See [Configuration](https://github.com/rtswstudio/LiveBoards/wiki/2.-Configurati
 
 Familiarize yourself with the concept of [Tables](https://github.com/rtswstudio/LiveBoards/wiki/3.-Tables) and [Boards](https://github.com/rtswstudio/LiveBoards/wiki/4.-Boards).
 
-Start developing and integrating clients using the [API Reference](https://github.com/rtswstudio/LiveBoards/wiki/5.-API-Reference).
+Start developing and integrating clients using the [API Reference](https://github.com/rtswstudio/LiveBoards/wiki/7.-API-Reference).
 
