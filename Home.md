@@ -24,12 +24,21 @@ $ ant -lib [PATH_TO_IVY_JAR]
 
 ### Run
 
-Start the application (`CTRL-C` to stop):
+Start the application:
 
 ```
 $ cd dist
 $ sh ./run.sh
 ```
+
+Or build and run using a Docker Image:
+
+```
+$ docker image build -t liveboards:0.1 .
+$ docker run -p 8888:8888 liveboards:0.1
+```
+
+To quit, press `CTRL-C`.
 
 ### Check
 
