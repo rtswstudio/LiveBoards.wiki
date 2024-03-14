@@ -6,6 +6,12 @@ LiveBoards allows real-time visualization of your data as events occur, using on
 
 **Note!** Examples for MacOS, Unix, & Linux.
 
+### Requirements
+
+- Make sure you have Java Development Kit version **17** or newer installed
+- Make sure you have Apache Ant **1.10** or newer installed
+- Make sure you have Apache Ivy **2.5** or newer installed (path to JAR file)
+
 ### Build
 
 Clone this repository (and check out a specific version if needed):
