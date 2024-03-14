@@ -8,7 +8,7 @@ For a quick start see [Running the Application](https://github.com/rtswstudio/Li
 
 See [Configuration](https://github.com/rtswstudio/LiveBoards/wiki/2.-Configuration) for further configuration options.
 
-Familiarize yourself with [Concepts](https://github.com/rtswstudio/LiveBoards/wiki/3.-Concepts) used in LiveBoards.
+Familiarize yourself with the concept of [Tables](https://github.com/rtswstudio/LiveBoards/wiki/3.-Tables) and [Boards](https://github.com/rtswstudio/LiveBoards/wiki/4.-Boards).
 
-Start developing and integrating clients using the [API Reference](https://github.com/rtswstudio/LiveBoards/wiki/4.-API-Reference).
+Start developing and integrating clients using the [API Reference](https://github.com/rtswstudio/LiveBoards/wiki/5.-API-Reference).
 
