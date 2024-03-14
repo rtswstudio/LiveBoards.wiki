@@ -4,4 +4,37 @@ LiveBoards allows real-time visualization of your data as events occur, using on
 
 ## Quick Start
 
-TODO
+**Note!** Examples for MacOS, Unix, & Linux.
+
+### Build
+
+Clone this repository (and check out a specific version if needed):
+
+```
+$ git clone https://github.com/rtswstudio/LiveBoards
+$ cd LiveBoards
+```
+
+Compile the code and create a distribution package:
+
+```
+$ ant clean
+$ ant -lib [PATH_TO_IVY_JAR]
+```
+
+### Run
+
+Start the application (`CTRL-C` to stop):
+
+```
+$ cd dist
+$ sh ./run.sh
+```
+
+### Check
+
+Check that the application is up and running:
+
+```
+$ curl "http://localhost:8888/api/v1/health"
+```
